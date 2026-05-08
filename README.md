@@ -1,5 +1,10 @@
 ## Hi there 👋
-
+- My name is DUAN Jianshun,and i come from Chaina.I am 21 years old and studying
+- computer science at Daegu Gatuli University.
+- My daily coursework is very rich,and my university life is fulfilling,
+- allowing me to acquire a lot of knowledge and meet many wonderful Korean classmantes,friends,and teachers.
+- Tomorrow after class,I wll go to the school cafeteria with my classmates for dinner.After finishing,we wll take a walk around the campus to admire the scenery.In the evening,we usually descend the mountain to enjoy some delicious food outside the campus.
+  
 <!--
 **duanjianshun436-create/duanjianshun436-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
